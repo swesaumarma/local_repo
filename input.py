@@ -1,4 +1,4 @@
-x = int(input("what's x? "))
-y = int(input("what's y? "))
+x = float(input("what's x? "))
+y = float(input("what's y? "))
 z = x + y
 print(f"Result = {z}")
